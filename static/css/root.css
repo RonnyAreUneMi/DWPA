@@ -1,0 +1,39 @@
+:root {
+  --color-fondo: #0a0118;
+  --color-fondo-alt: #14082b;
+  --color-superficie: #1a0b2e;
+  --color-superficie-elev: #241340;
+
+  --color-primario: #a855f7;
+  --color-primario-claro: #c084fc;
+  --color-primario-oscuro: #7e22ce;
+  --color-secundario: #6d28d9;
+
+  --color-neon: #d946ef;
+  --color-cian: #22d3ee;
+  --color-verde: #22c55e;
+
+  --color-texto: #ede9fe;
+  --color-texto-suave: #a78bfa;
+  --color-texto-mute: #6b5b95;
+
+  --color-borde: #3b1f6b;
+  --color-error: #f43f5e;
+  --color-exito: #10b981;
+
+  --espacio-xs: 0.5rem;
+  --espacio-sm: 0.75rem;
+  --espacio-md: 1rem;
+  --espacio-lg: 2rem;
+  --espacio-xl: 3rem;
+
+  --radio: 6px;
+  --radio-lg: 12px;
+  --sombra: 0 4px 20px rgba(168, 85, 247, 0.25);
+  --sombra-neon: 0 0 20px rgba(217, 70, 239, 0.5);
+  --glow-primario: 0 0 12px rgba(168, 85, 247, 0.6);
+
+  --fuente-titulo: "Orbitron", "Segoe UI", sans-serif;
+  --fuente-base: "Rajdhani", "Segoe UI", system-ui, sans-serif;
+  --fuente-mono: "JetBrains Mono", "Consolas", monospace;
+}

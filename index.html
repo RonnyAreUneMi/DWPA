@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeLab Arena | Taller Gamer de Programación Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="static/css/root.css" />
+  <link rel="stylesheet" href="static/css/base.css" />
+  <link rel="stylesheet" href="static/css/header.css" />
+  <link rel="stylesheet" href="static/css/hero.css" />
+  <link rel="stylesheet" href="static/css/sections.css" />
+  <link rel="stylesheet" href="static/css/buttons.css" />
+  <link rel="stylesheet" href="static/css/forms.css" />
+  <link rel="stylesheet" href="static/css/overlay.css" />
+  <link rel="stylesheet" href="static/css/drawer.css" />
+  <link rel="stylesheet" href="static/css/modal.css" />
+  <link rel="stylesheet" href="static/css/design-system.css" />
+  <link rel="stylesheet" href="static/css/footer.css" />
+  <link rel="stylesheet" href="static/css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="contenedor header-contenido">
+      <a href="#inicio" class="logo">&lt;/CodeLab_Arena&gt;</a>
+      <nav class="nav-principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#temario">Skills</a></li>
+          <li><button type="button" id="btn-abrir-ds" class="nav-btn">Design System</button></li>
+          <li><button type="button" id="btn-abrir-form" class="nav-btn nav-btn-primario">Unirse</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="contenedor">
+        <h1>Level Up tu Código</h1>
+        <p class="hero-texto">
+          Domina HTML, CSS y JavaScript en un taller con vibra gamer. Misiones,
+          retos y boss fights para convertirte en dev fullstack.
+        </p>
+        <div class="hero-acciones">
+          <button id="btn-info" class="boton boton-primario" type="button">
+            Iniciar misión
+          </button>
+          <button id="btn-abrir-form-hero" class="boton boton-secundario" type="button">
+            Crear personaje
+          </button>
+        </div>
+        <p id="mensaje-info" class="mensaje-info oculto">
+          [INFO] Duración: 8 semanas · Sábados 9:00–12:00 · Certificado digital
+          al completar todas las misiones. XP requerido: 0.
+        </p>
+      </div>
+    </section>
+
+    <section id="temario" class="seccion">
+      <div class="contenedor">
+        <h2>Skills Desbloqueables</h2>
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <h3>HTML semántico</h3>
+            <p>Estructura tu contenido con etiquetas correctas y mejora la accesibilidad de tus proyectos.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>CSS moderno</h3>
+            <p>Diseña interfaces atractivas con flexbox, grid, variables y animaciones nivel pro.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>JavaScript interactivo</h3>
+            <p>Da vida a tus páginas con eventos, validaciones y manipulación dinámica del DOM.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="contenedor">
+      <p><span class="logo-mini">&lt;/CodeLab_Arena&gt;</span></p>
+      <p>&copy; 2026 — Taller Gamer de Programación Web.</p>
+      <p>Hecho con HTML, CSS y JavaScript.</p>
+    </div>
+  </footer>
+
+  <div id="overlay" class="overlay oculto"></div>
+
+
+  <aside
+    id="ds-drawer"
+    class="drawer"
+    aria-label="Design System"
+    aria-hidden="true"
+  >
+    <header class="drawer-header">
+      <h2>// Design System</h2>
+      <button type="button" id="btn-cerrar-ds" class="btn-cerrar" aria-label="Cerrar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </header>
+
+    <div class="drawer-body">
+      <article class="ds-bloque">
+        <h3>Paleta de colores</h3>
+        <div class="ds-colores">
+          <div class="ds-color">
+            <div class="ds-swatch" style="background: var(--color-primario)"></div>
+            <div class="ds-color-info"><strong>Primario</strong><code>#a855f7</code></div>
+          </div>
+          <div class="ds-color">
+            <div class="ds-swatch" style="background: var(--color-neon)"></div>
+            <div class="ds-color-info"><strong>Neón</strong><code>#d946ef</code></div>
+          </div>
+          <div class="ds-color">
+            <div class="ds-swatch" style="background: var(--color-secundario)"></div>
+            <div class="ds-color-info"><strong>Secundario</strong><code>#6d28d9</code></div>
+          </div>
+          <div class="ds-color">
+            <div class="ds-swatch" style="background: var(--color-cian)"></div>
+            <div class="ds-color-info"><strong>Cian</strong><code>#22d3ee</code></div>
+          </div>
+          <div class="ds-color">
+            <div class="ds-swatch" style="background: var(--color-fondo)"></div>
+            <div class="ds-color-info"><strong>Fondo</strong><code>#0a0118</code></div>
+          </div>
+          <div class="ds-color">
+            <div class="ds-swatch" style="background: var(--color-error)"></div>
+            <div class="ds-color-info"><strong>Error</strong><code>#f43f5e</code></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="ds-bloque">
+        <h3>Tipografía</h3>
+        <div class="ds-tipo">
+          <div class="ds-tipo-item">
+            <span class="etiqueta">Orbitron · H1</span>
+            <p class="ds-h1-demo">PRESS START</p>
+          </div>
+          <div class="ds-tipo-item">
+            <span class="etiqueta">Orbitron · H2</span>
+            <p class="ds-h2-demo">Game Loop</p>
+          </div>
+          <div class="ds-tipo-item">
+            <span class="etiqueta">Orbitron · H3</span>
+            <p class="ds-h3-demo">Quest Title</p>
+          </div>
+          <div class="ds-tipo-item">
+            <span class="etiqueta">Rajdhani · Body</span>
+            <p>Texto base — el dragón salta sobre el dev perezoso.</p>
+          </div>
+          <div class="ds-tipo-item">
+            <span class="etiqueta">JetBrains Mono · Code</span>
+            <p class="ds-mono-demo">const xp = level * 100;</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="ds-bloque">
+        <h3>Espaciado</h3>
+        <div class="ds-espaciado">
+          <div class="ds-espacio-item"><span class="ds-bar" style="width: 0.5rem"></span><code>--espacio-xs · 0.5rem</code></div>
+          <div class="ds-espacio-item"><span class="ds-bar" style="width: 0.75rem"></span><code>--espacio-sm · 0.75rem</code></div>
+          <div class="ds-espacio-item"><span class="ds-bar" style="width: 1rem"></span><code>--espacio-md · 1rem</code></div>
+          <div class="ds-espacio-item"><span class="ds-bar" style="width: 2rem"></span><code>--espacio-lg · 2rem</code></div>
+          <div class="ds-espacio-item"><span class="ds-bar" style="width: 3rem"></span><code>--espacio-xl · 3rem</code></div>
+        </div>
+      </article>
+
+      <article class="ds-bloque">
+        <h3>Botones</h3>
+        <div class="ds-botones">
+          <button type="button" class="boton boton-primario">Primario</button>
+          <button type="button" class="boton boton-secundario">Secundario</button>
+        </div>
+      </article>
+    </div>
+  </aside>
+
+  <div
+    id="form-modal"
+    class="modal oculto"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="form-titulo"
+  >
+    <div class="modal-contenido">
+      <header class="modal-header">
+        <h2 id="form-titulo">Crear personaje</h2>
+        <button type="button" id="btn-cerrar-form" class="btn-cerrar" aria-label="Cerrar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </header>
+
+      <p class="modal-subtitulo">Completa tu ficha de jugador para unirte al taller.</p>
+
+      <form
+        id="formulario"
+        class="formulario"
+        action="https://httpbin.org/post"
+        method="POST"
+        novalidate
+      >
+        <div class="campo">
+          <label for="nombre">Nombre de jugador</label>
+          <div class="input-wrap">
+            <span class="input-icono">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </span>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana_Dev" required minlength="3" />
+          </div>
+          <small class="error" id="error-nombre"></small>
+        </div>
+
+        <div class="campo">
+          <label for="email">Correo electrónico</label>
+          <div class="input-wrap">
+            <span class="input-icono">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </span>
+            <input type="email" id="email" name="email" placeholder="ana@correo.com" required />
+          </div>
+          <small class="error" id="error-email"></small>
+        </div>
+
+        <div class="campo">
+          <label for="password">Contraseña</label>
+          <div class="input-wrap">
+            <span class="input-icono">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </span>
+            <input type="password" id="password" name="password" placeholder="Mínimo 6 caracteres" required minlength="6" />
+          </div>
+          <small class="error" id="error-password"></small>
+        </div>
+
+        <div class="campo">
+          <label for="edad">Edad</label>
+          <div class="input-wrap">
+            <span class="input-icono">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M10 22V11a3 3 0 1 1 4 0v11"/><path d="M2 9h20"/><path d="M2 15h20"/></svg>
+            </span>
+            <input type="number" id="edad" name="edad" min="15" max="80" placeholder="Entre 15 y 80" required />
+          </div>
+          <small class="error" id="error-edad"></small>
+        </div>
+
+        <div class="campo">
+          <label for="modalidad">Modalidad preferida</label>
+          <div class="input-wrap">
+            <span class="input-icono">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <select id="modalidad" name="modalidad" required>
+              <option value="">Selecciona una opción</option>
+              <option value="presencial">Presencial</option>
+              <option value="virtual">Virtual</option>
+              <option value="hibrida">Híbrida</option>
+            </select>
+          </div>
+          <small class="error" id="error-modalidad"></small>
+        </div>
+
+        <fieldset class="campo campo-grupo">
+          <legend>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Clase de jugador
+          </legend>
+          <label class="opcion">
+            <input type="radio" name="nivel" value="principiante" required />
+            Novato (principiante)
+          </label>
+          <label class="opcion">
+            <input type="radio" name="nivel" value="intermedio" />
+            Aventurero (intermedio)
+          </label>
+          <label class="opcion">
+            <input type="radio" name="nivel" value="avanzado" />
+            Maestro (avanzado)
+          </label>
+          <small class="error" id="error-nivel"></small>
+        </fieldset>
+
+        <div class="campo">
+          <label class="opcion">
+            <input type="checkbox" id="terminos" name="terminos" required />
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Acepto los términos y condiciones del taller
+          </label>
+          <small class="error" id="error-terminos"></small>
+        </div>
+
+        <button type="submit" class="boton boton-primario boton-bloque">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+          Enviar inscripción
+        </button>
+
+        <p id="mensaje-exito" class="mensaje-exito oculto">
+          ¡Inscripción enviada correctamente! Te contactaremos pronto.
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="static/js/info.js"></script>
+  <script src="static/js/drawer.js"></script>
+  <script src="static/js/modal.js"></script>
+  <script src="static/js/form.js"></script>
+</body>
+</html>

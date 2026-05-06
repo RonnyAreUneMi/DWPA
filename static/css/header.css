@@ -1,0 +1,92 @@
+.site-header {
+  background-color: rgba(10, 1, 24, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--color-borde);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--espacio-md);
+}
+
+.logo {
+  font-family: var(--fuente-mono);
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: var(--color-primario-claro);
+  text-shadow: var(--glow-primario);
+  letter-spacing: 1px;
+}
+
+.nav-principal ul {
+  display: flex;
+  gap: var(--espacio-lg);
+  align-items: center;
+}
+
+.nav-principal a {
+  font-weight: 600;
+  color: var(--color-texto-suave);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+.nav-principal a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-primario), var(--color-neon));
+  transition: width 0.3s ease;
+}
+
+.nav-principal a:hover {
+  color: var(--color-primario-claro);
+  text-shadow: var(--glow-primario);
+}
+
+.nav-principal a:hover::after {
+  width: 100%;
+}
+
+.nav-btn {
+  background: transparent;
+  border: 1px solid var(--color-borde);
+  color: var(--color-texto-suave);
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radio);
+  font-family: var(--fuente-base);
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nav-btn:hover {
+  border-color: var(--color-primario);
+  color: var(--color-primario-claro);
+  box-shadow: var(--glow-primario);
+}
+
+.nav-btn-primario {
+  background: linear-gradient(135deg, var(--color-primario), var(--color-neon));
+  color: white;
+  border-color: transparent;
+}
+
+.nav-btn-primario:hover {
+  color: white;
+  box-shadow: 0 0 20px rgba(217, 70, 239, 0.5);
+}

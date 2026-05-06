@@ -1,0 +1,8 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(10, 1, 24, 0.75);
+  backdrop-filter: blur(4px);
+  z-index: 50;
+  animation: fadeIn 0.25s ease;
+}

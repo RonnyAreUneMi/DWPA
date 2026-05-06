@@ -1,0 +1,18 @@
+.site-footer {
+  background-color: var(--color-fondo);
+  border-top: 1px solid var(--color-borde);
+  padding: var(--espacio-lg) 0;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: var(--espacio-xs) 0;
+  font-size: 0.9rem;
+  color: var(--color-texto-suave);
+}
+
+.site-footer .logo-mini {
+  font-family: var(--fuente-mono);
+  color: var(--color-primario-claro);
+  text-shadow: var(--glow-primario);
+}

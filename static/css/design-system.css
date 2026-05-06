@@ -1,0 +1,102 @@
+.ds-bloque {
+  margin-bottom: var(--espacio-lg);
+  padding-bottom: var(--espacio-lg);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.ds-bloque:last-child {
+  border-bottom: none;
+}
+
+.ds-bloque h3 {
+  color: var(--color-primario-claro);
+  margin-bottom: var(--espacio-md);
+  font-size: 1rem;
+  border-left: 3px solid var(--color-neon);
+  padding-left: var(--espacio-sm);
+}
+
+.ds-colores {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--espacio-sm);
+}
+
+.ds-color {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-xs);
+}
+
+.ds-swatch {
+  height: 60px;
+  border-radius: var(--radio);
+  border: 1px solid var(--color-borde);
+}
+
+.ds-color-info {
+  font-family: var(--fuente-mono);
+  font-size: 0.75rem;
+}
+
+.ds-color-info strong {
+  display: block;
+  color: var(--color-texto);
+  font-size: 0.8rem;
+}
+
+.ds-color-info code {
+  color: var(--color-texto-suave);
+}
+
+.ds-tipo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-md);
+}
+
+.ds-tipo-item {
+  padding: var(--espacio-sm);
+  border-left: 2px solid var(--color-borde);
+}
+
+.ds-tipo-item .etiqueta {
+  font-family: var(--fuente-mono);
+  font-size: 0.7rem;
+  color: var(--color-texto-mute);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.ds-h1-demo { font-family: var(--fuente-titulo); font-size: 1.8rem; color: var(--color-primario-claro); }
+.ds-h2-demo { font-family: var(--fuente-titulo); font-size: 1.4rem; color: var(--color-primario-claro); }
+.ds-h3-demo { font-family: var(--fuente-titulo); font-size: 1.1rem; color: var(--color-primario-claro); }
+.ds-mono-demo { font-family: var(--fuente-mono); color: var(--color-cian); }
+
+.ds-espaciado {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-sm);
+}
+
+.ds-espacio-item {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-md);
+  font-family: var(--fuente-mono);
+  font-size: 0.8rem;
+  color: var(--color-texto-suave);
+}
+
+.ds-bar {
+  height: 12px;
+  background: linear-gradient(90deg, var(--color-primario), var(--color-neon));
+  border-radius: 3px;
+}
+
+.ds-botones {
+  display: flex;
+  gap: var(--espacio-sm);
+  flex-wrap: wrap;
+}

@@ -1,0 +1,16 @@
+@media (max-width: 700px) {
+  .header-contenido {
+    flex-direction: column;
+    gap: var(--espacio-sm);
+  }
+
+  .nav-principal ul {
+    gap: var(--espacio-sm);
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .ds-colores {
+    grid-template-columns: 1fr;
+  }
+}
